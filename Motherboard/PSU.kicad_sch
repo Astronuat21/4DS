@@ -8014,8 +8014,16 @@
 		(uuid "1bc67f21-a20e-4e76-9ed2-527a9b0ca774")
 	)
 	(no_connect
+		(at 520.7 313.69)
+		(uuid "54bfc84d-e19d-49c4-85b1-251c9c6dd62f")
+	)
+	(no_connect
 		(at 226.06 255.27)
 		(uuid "5df08b7c-fa92-4542-9adb-0c4512cd714f")
+	)
+	(no_connect
+		(at 520.7 311.15)
+		(uuid "c6596676-fb25-4041-a235-d81f28006350")
 	)
 	(no_connect
 		(at 135.89 273.05)
@@ -22475,7 +22483,7 @@
 				)
 			)
 		)
-		(property "MPN" "MCR01MZPF1002"
+		(property "MPN" "NQ02WGF2201TCE"
 			(at 170.18 149.86 90)
 			(hide yes)
 			(show_name no)

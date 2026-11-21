@@ -1,19 +1,19 @@
 {
   "board": {
-    "active_layer": 0,
-    "active_layer_preset": "",
-    "auto_track_width": false,
+    "active_layer": 7,
+    "active_layer_preset": "All Useful Layers",
+    "auto_track_width": true,
     "hidden_netclasses": [],
     "hidden_nets": [],
     "high_contrast_mode": 0,
-    "net_color_mode": 1,
+    "net_color_mode": 0,
     "opacity": {
-      "images": 0.6,
+      "images": 0.6000000238418579,
       "pads": 1.0,
-      "shapes": 1.0,
+      "shapes": 0.9100000262260437,
       "tracks": 1.0,
       "vias": 1.0,
-      "zones": 0.6299999952316284
+      "zones": 0.25
     },
     "prototype_zone_fills": false,
     "selection_filter": {
@@ -36,8 +36,6 @@
       "grid",
       "footprints_front",
       "footprints_back",
-      "footprint_values",
-      "footprint_references",
       "tracks",
       "drc_errors",
       "drawing_sheet",
@@ -47,9 +45,10 @@
       "drc_warnings",
       "locked_item_shadows",
       "conflict_shadows",
-      "shapes"
+      "shapes",
+      "ly_points"
     ],
-    "visible_layers": "ffffffff_ffffffff_ffffffff_ffffffef",
+    "visible_layers": "ffffffff_ffffffff_fffffff5_ffffffef",
     "zone_display_mode": 0
   },
   "git": {
