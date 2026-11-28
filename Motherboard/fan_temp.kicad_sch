@@ -2726,7 +2726,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 332.74 167.64 90)
 			(hide yes)
 			(show_name no)
@@ -3596,7 +3596,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 341.63 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -5195,7 +5195,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 391.16 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -5606,7 +5606,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 332.74 162.56 90)
 			(hide yes)
 			(show_name no)
@@ -6312,7 +6312,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 365.76 152.4 90)
 			(hide yes)
 			(show_name no)
@@ -6691,7 +6691,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 353.06 152.4 0)
 			(hide yes)
 			(show_name no)

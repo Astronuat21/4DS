@@ -4484,7 +4484,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 342.9 180.34 90)
 			(hide yes)
 			(show_name no)
@@ -4677,6 +4677,17 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
+			(at 346.71 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "any/open"
 			(at 346.71 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -5178,7 +5189,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 196.85 251.46 90)
 			(hide yes)
 			(show_name no)
@@ -5326,7 +5337,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 217.17 251.46 90)
 			(hide yes)
 			(show_name no)
@@ -5631,7 +5642,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 227.33 251.46 90)
 			(hide yes)
 			(show_name no)
@@ -6113,6 +6124,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "any/open"
+			(at 346.71 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "bd42e3ec-465f-4387-81ef-0bb285a0a50d")
 		)
@@ -6219,7 +6241,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 342.9 259.08 90)
 			(hide yes)
 			(show_name no)
@@ -6364,7 +6386,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 281.94 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -6536,7 +6558,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 207.01 251.46 90)
 			(hide yes)
 			(show_name no)
@@ -6906,7 +6928,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 351.79 228.6 0)
 			(hide yes)
 			(show_name no)

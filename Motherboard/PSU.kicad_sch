@@ -12915,7 +12915,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 344.17 166.37 90)
 			(hide yes)
 			(show_name no)
@@ -12937,7 +12937,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "RC0402FR-07931KL"
 			(at 344.17 166.37 90)
 			(hide yes)
 			(show_name no)
@@ -13108,6 +13108,17 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
+			(at 290.83 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "any/open"
 			(at 290.83 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -13527,7 +13538,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 262.89 215.9 90)
 			(hide yes)
 			(show_name no)
@@ -14788,7 +14799,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 156.21 274.32 90)
 			(hide yes)
 			(show_name no)
@@ -16182,7 +16193,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 232.41 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -16316,7 +16327,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 337.82 146.05 90)
 			(hide yes)
 			(show_name no)
@@ -16687,7 +16698,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 453.39 180.34 90)
 			(hide yes)
 			(show_name no)
@@ -17125,7 +17136,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 213.36 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -17897,7 +17908,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 193.04 245.11 90)
 			(hide yes)
 			(show_name no)
@@ -18042,7 +18053,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 311.15 217.17 90)
 			(hide yes)
 			(show_name no)
@@ -18633,7 +18644,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 407.67 182.88 90)
 			(hide yes)
 			(show_name no)
@@ -18925,7 +18936,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 405.13 132.08 90)
 			(hide yes)
 			(show_name no)
@@ -19070,7 +19081,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 461.01 184.15 90)
 			(hide yes)
 			(show_name no)
@@ -19785,7 +19796,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "MCWR04X3922FTL"
 			(at 330.2 173.99 90)
 			(hide yes)
 			(show_name no)
@@ -20053,7 +20064,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 361.95 252.73 90)
 			(hide yes)
 			(show_name no)
@@ -20354,7 +20365,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 267.97 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -21530,7 +21541,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 292.1 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -22235,6 +22246,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "any/open"
+			(at 331.47 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "11a70d34-03e9-4fe8-8c96-9be32e097630")
 		)
@@ -22327,7 +22349,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 172.72 273.05 90)
 			(hide yes)
 			(show_name no)
@@ -22461,7 +22483,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 170.18 149.86 90)
 			(hide yes)
 			(show_name no)
@@ -22606,7 +22628,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 369.57 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -22764,7 +22786,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 165.1 273.05 90)
 			(hide yes)
 			(show_name no)
@@ -23177,6 +23199,17 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
+			(at 280.67 158.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "any/open"
 			(at 280.67 158.75 90)
 			(hide yes)
 			(show_name no)
@@ -24032,7 +24065,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 166.37 161.29 90)
 			(hide yes)
 			(show_name no)
@@ -24246,7 +24279,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 223.52 162.56 90)
 			(hide yes)
 			(show_name no)
@@ -25074,7 +25107,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 370.84 207.01 90)
 			(hide yes)
 			(show_name no)
@@ -25221,7 +25254,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 120.65 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -25568,7 +25601,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 184.15 154.94 90)
 			(hide yes)
 			(show_name no)
@@ -25590,7 +25623,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "AC0402FR-07226RL"
 			(at 184.15 154.94 90)
 			(hide yes)
 			(show_name no)
@@ -25950,7 +25983,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 232.41 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -26982,7 +27015,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 381 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -27410,6 +27443,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "any/open"
+			(at 306.07 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "28749789-c0f0-4374-b54f-fca24a07237a")
 		)
@@ -27635,6 +27679,17 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
+			(at 454.66 172.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "any/open"
 			(at 454.66 172.72 90)
 			(hide yes)
 			(show_name no)
@@ -28036,7 +28091,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 232.41 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -28184,7 +28239,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 381 241.3 90)
 			(hide yes)
 			(show_name no)
@@ -29658,7 +29713,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 284.48 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -30162,7 +30217,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 208.28 172.72 90)
 			(hide yes)
 			(show_name no)
@@ -30184,7 +30239,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "RC0402FR-07169RL"
 			(at 208.28 172.72 90)
 			(hide yes)
 			(show_name no)
@@ -31199,7 +31254,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 234.95 250.19 90)
 			(hide yes)
 			(show_name no)
@@ -31525,6 +31580,17 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
+			(at 429.26 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "any/open"
 			(at 429.26 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -32168,6 +32234,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "any/open"
+			(at 218.44 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f956cc61-599e-4306-ba5b-76388377fd07")
 		)
@@ -32626,7 +32703,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 232.41 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -33207,7 +33284,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 148.59 274.32 90)
 			(hide yes)
 			(show_name no)
@@ -33352,7 +33429,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 193.04 248.92 90)
 			(hide yes)
 			(show_name no)
@@ -33728,6 +33805,28 @@
 				)
 			)
 		)
+		(property "Specifications (For Resistors/Capacitors)" "N/A"
+			(at 187.96 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "any/open"
+			(at 187.96 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "21"
 			(uuid "0c368b3e-d670-455e-a6bc-a29551488262")
 		)
@@ -33877,7 +33976,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 276.86 237.49 90)
 			(hide yes)
 			(show_name no)
@@ -33888,7 +33987,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "10k 1% 100mW 0603"
+		(property "Specifications (For Resistors/Capacitors)" "10k 1% 63mW 0402"
 			(at 276.86 237.49 90)
 			(hide yes)
 			(show_name no)
@@ -33899,7 +33998,7 @@
 				)
 			)
 		)
-		(property "MPN" "KTR03EZPF1002"
+		(property "MPN" "MCR01MZPF1002"
 			(at 276.86 237.49 90)
 			(hide yes)
 			(show_name no)
@@ -35679,7 +35778,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 416.56 229.87 90)
 			(hide yes)
 			(show_name no)
@@ -35970,7 +36069,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 218.44 170.18 90)
 			(hide yes)
 			(show_name no)
@@ -36262,7 +36361,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 427.99 237.49 90)
 			(hide yes)
 			(show_name no)
@@ -36630,7 +36729,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 223.52 170.18 90)
 			(hide yes)
 			(show_name no)
@@ -37817,7 +37916,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 182.88 147.32 90)
 			(hide yes)
 			(show_name no)
@@ -38040,7 +38139,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 344.17 173.99 90)
 			(hide yes)
 			(show_name no)
@@ -38712,7 +38811,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 232.41 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -38936,7 +39035,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 180.34 273.05 90)
 			(hide yes)
 			(show_name no)
@@ -39071,7 +39170,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 262.89 223.52 90)
 			(hide yes)
 			(show_name no)
@@ -39296,7 +39395,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 381 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -39888,7 +39987,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 330.2 142.24 90)
 			(hide yes)
 			(show_name no)

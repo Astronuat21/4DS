@@ -13441,6 +13441,16 @@
 	)
 	(text "double check RST\n"
 		(exclude_from_sim no)
+		(at 387.5756 364.2082 0)
+		(effects
+			(font
+				(size 5 5)
+			)
+		)
+		(uuid "0ddbdc62-8948-4f89-a9af-4deb0f6753c7")
+	)
+	(text "double check RST\n"
+		(exclude_from_sim no)
 		(at 312.674 346.202 0)
 		(effects
 			(font
@@ -13478,6 +13488,16 @@
 			)
 		)
 		(uuid "a8cd88d3-371d-404b-8ded-462caf096f07")
+	)
+	(text "double check RST\n"
+		(exclude_from_sim no)
+		(at 435.3676 313.2086 0)
+		(effects
+			(font
+				(size 5 5)
+			)
+		)
+		(uuid "bcce0dc6-e870-4d39-b6ae-b2a9c9ab3a50")
 	)
 	(text "double check RST\n"
 		(exclude_from_sim no)
@@ -22963,7 +22983,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "56k/1%"
+		(property "Value" "470R/1%"
 			(at 546.1 236.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23007,7 +23027,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 547.37 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -23018,7 +23038,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "56k 1% 63mW 0402"
+		(property "Specifications (For Resistors/Capacitors)" "470R 1% 63mW 0402"
 			(at 547.37 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -23029,7 +23049,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRGCQ0402F56K"
+		(property "MPN" "SFR01MZPF4700"
 			(at 547.37 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -23574,7 +23594,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "56k/1%"
+		(property "Value" "470R/1%"
 			(at 539.75 236.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23618,7 +23638,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 541.02 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -23629,7 +23649,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "56k 1% 63mW 0402"
+		(property "Specifications (For Resistors/Capacitors)" "470R 1% 63mW 0402"
 			(at 541.02 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -23640,7 +23660,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRGCQ0402F56K"
+		(property "MPN" "SFR01MZPF4700"
 			(at 541.02 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -23769,7 +23789,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 789.94 334.01 90)
 			(hide yes)
 			(show_name no)
@@ -24011,6 +24031,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "any/open"
+			(at 651.51 237.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c596b37d-f351-49a4-9139-06145215c9b4")
 		)
@@ -24101,7 +24132,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "10uF 0402 Ceramic 20% 10V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 20% 16V X7R"
 			(at 521.97 212.09 90)
 			(hide yes)
 			(show_name no)
@@ -24112,7 +24143,7 @@
 				)
 			)
 		)
-		(property "MPN" "GMC04X5R106M10NT"
+		(property "MPN" "any/open"
 			(at 521.97 212.09 90)
 			(hide yes)
 			(show_name no)
@@ -24193,7 +24224,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "56k/1%"
+		(property "Value" "470R/1%"
 			(at 548.64 236.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24237,7 +24268,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 549.91 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -24248,7 +24279,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "56k 1% 63mW 0402"
+		(property "Specifications (For Resistors/Capacitors)" "470R 1% 63mW 0402"
 			(at 549.91 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -24259,7 +24290,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRGCQ0402F56K"
+		(property "MPN" "SFR01MZPF4700"
 			(at 549.91 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -25455,7 +25486,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 321.31 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -25477,7 +25508,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "0805W8F9092T5E"
 			(at 321.31 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -25718,7 +25749,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "56k/1%"
+		(property "Value" "470R/1%"
 			(at 552.45 236.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25762,7 +25793,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 553.72 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -25773,7 +25804,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "56k 1% 63mW 0402"
+		(property "Specifications (For Resistors/Capacitors)" "470R 1% 63mW 0402"
 			(at 553.72 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -25784,7 +25815,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRGCQ0402F56K"
+		(property "MPN" "SFR01MZPF4700"
 			(at 553.72 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -26070,7 +26101,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 751.84 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -26092,7 +26123,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "0805W8F9092T5E"
 			(at 751.84 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -26471,7 +26502,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 669.29 248.92 90)
 			(hide yes)
 			(show_name no)
@@ -26617,7 +26648,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 683.26 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -26763,7 +26794,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 673.1 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -26908,7 +26939,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 166.37 267.97 90)
 			(hide yes)
 			(show_name no)
@@ -27053,7 +27084,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 633.73 246.38 90)
 			(hide yes)
 			(show_name no)
@@ -27187,7 +27218,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "10uF 0402 Ceramic 20% 10V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 20% 16V X7R"
 			(at 521.97 214.63 90)
 			(hide yes)
 			(show_name no)
@@ -27198,7 +27229,7 @@
 				)
 			)
 		)
-		(property "MPN" "GMC04X5R106M10NT"
+		(property "MPN" "any/open"
 			(at 521.97 214.63 90)
 			(hide yes)
 			(show_name no)
@@ -27471,7 +27502,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 377.19 323.85 90)
 			(hide yes)
 			(show_name no)
@@ -27902,7 +27933,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 623.57 236.22 90)
 			(hide yes)
 			(show_name no)
@@ -28080,6 +28111,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "any/open"
+			(at 651.51 245.11 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "81131c4b-46a4-4fc0-bb62-750573468728")
 		)
@@ -28208,7 +28250,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LQH32CN220K23L:LQH32DN100K23L"
+		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
 			(at 828.98 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -28288,6 +28330,17 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
+			(at 734.06 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "any/open"
 			(at 734.06 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -28564,7 +28617,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 226.06 255.27 90)
 			(hide yes)
 			(show_name no)
@@ -28778,7 +28831,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "10uF 0402 Ceramic 20% 10V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 20% 16V X7R"
 			(at 521.97 203.2 90)
 			(hide yes)
 			(show_name no)
@@ -28789,7 +28842,7 @@
 				)
 			)
 		)
-		(property "MPN" "GMC04X5R106M10NT"
+		(property "MPN" "any/open"
 			(at 521.97 203.2 90)
 			(hide yes)
 			(show_name no)
@@ -28870,7 +28923,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "56k/1%"
+		(property "Value" "470R/1%"
 			(at 95.25 257.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28914,7 +28967,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 96.52 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -28925,7 +28978,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "56k 1% 63mW 0402"
+		(property "Specifications (For Resistors/Capacitors)" "470R 1% 63mW 0402"
 			(at 96.52 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -28936,7 +28989,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRGCQ0402F56K"
+		(property "MPN" "SFR01MZPF4700"
 			(at 96.52 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -29223,7 +29276,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 764.54 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -29338,7 +29391,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-89-3"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
 			(at 109.22 285.115 0)
 			(hide yes)
 			(show_name no)
@@ -29374,7 +29427,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 114.3 283.21 0)
 			(hide yes)
 			(show_name no)
@@ -29544,7 +29597,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 674.37 248.92 90)
 			(hide yes)
 			(show_name no)
@@ -29770,7 +29823,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 633.73 236.22 90)
 			(hide yes)
 			(show_name no)
@@ -30145,7 +30198,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "56k/1%"
+		(property "Value" "470R/1%"
 			(at 88.9 257.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30189,7 +30242,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 90.17 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -30200,7 +30253,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "56k 1% 63mW 0402"
+		(property "Specifications (For Resistors/Capacitors)" "470R 1% 63mW 0402"
 			(at 90.17 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -30211,7 +30264,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRGCQ0402F56K"
+		(property "MPN" "SFR01MZPF4700"
 			(at 90.17 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -30345,7 +30398,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "10uF 0402 Ceramic 20% 10V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 20% 16V X7R"
 			(at 77.47 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -30356,7 +30409,7 @@
 				)
 			)
 		)
-		(property "MPN" "GMC04X5R106M10NT"
+		(property "MPN" "any/open"
 			(at 77.47 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -30528,6 +30581,17 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
+			(at 685.8 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "any/open"
 			(at 685.8 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -31003,7 +31067,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "10uF 0402 Ceramic 20% 10V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 20% 16V X7R"
 			(at 77.47 236.22 90)
 			(hide yes)
 			(show_name no)
@@ -31014,7 +31078,7 @@
 				)
 			)
 		)
-		(property "MPN" "GMC04X5R106M10NT"
+		(property "MPN" "any/open"
 			(at 77.47 236.22 90)
 			(hide yes)
 			(show_name no)
@@ -31228,7 +31292,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "10uF 0402 Ceramic 20% 10V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 20% 16V X7R"
 			(at 77.47 247.65 90)
 			(hide yes)
 			(show_name no)
@@ -31239,7 +31303,7 @@
 				)
 			)
 		)
-		(property "MPN" "GMC04X5R106M10NT"
+		(property "MPN" "any/open"
 			(at 77.47 247.65 90)
 			(hide yes)
 			(show_name no)
@@ -31518,7 +31582,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "10uF 0402 Ceramic 20% 10V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 20% 16V X7R"
 			(at 521.97 200.66 90)
 			(hide yes)
 			(show_name no)
@@ -31529,7 +31593,7 @@
 				)
 			)
 		)
-		(property "MPN" "GMC04X5R106M10NT"
+		(property "MPN" "any/open"
 			(at 521.97 200.66 90)
 			(hide yes)
 			(show_name no)
@@ -31788,6 +31852,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "any/open"
+			(at 143.51 261.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "45641cb1-2455-41a4-bd2f-90d8d9506c60")
 		)
@@ -31889,7 +31964,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 171.45 267.97 90)
 			(hide yes)
 			(show_name no)
@@ -32092,7 +32167,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 779.78 269.24 90)
 			(hide yes)
 			(show_name no)
@@ -32385,7 +32460,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 345.44 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -32553,7 +32628,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 215.9 255.27 90)
 			(hide yes)
 			(show_name no)
@@ -32714,7 +32789,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "56k/1%"
+		(property "Value" "470R/1%"
 			(at 110.49 257.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32758,7 +32833,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 111.76 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -32769,7 +32844,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "56k 1% 63mW 0402"
+		(property "Specifications (For Resistors/Capacitors)" "470R 1% 63mW 0402"
 			(at 111.76 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -32780,7 +32855,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRGCQ0402F56K"
+		(property "MPN" "SFR01MZPF4700"
 			(at 111.76 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -33066,7 +33141,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 368.3 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -33446,7 +33521,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 171.45 257.81 90)
 			(hide yes)
 			(show_name no)
@@ -33580,7 +33655,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "10uF 0402 Ceramic 20% 10V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 20% 16V X7R"
 			(at 521.97 223.52 90)
 			(hide yes)
 			(show_name no)
@@ -33591,7 +33666,7 @@
 				)
 			)
 		)
-		(property "MPN" "GMC04X5R106M10NT"
+		(property "MPN" "any/open"
 			(at 521.97 223.52 90)
 			(hide yes)
 			(show_name no)
@@ -33737,7 +33812,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 668.02 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -33883,7 +33958,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 176.53 257.81 90)
 			(hide yes)
 			(show_name no)
@@ -34028,7 +34103,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 623.57 246.38 90)
 			(hide yes)
 			(show_name no)
@@ -34200,6 +34275,17 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
+			(at 228.6 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "any/open"
 			(at 228.6 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -34554,7 +34640,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LQH32CN220K23L:LQH32DN100K23L"
+		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
 			(at 398.45 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -34634,6 +34720,17 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
+			(at 303.53 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "any/open"
 			(at 303.53 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -34809,7 +34906,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 758.19 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -35189,7 +35286,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 322.58 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -35348,7 +35445,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 736.6 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -35558,6 +35655,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "any/open"
+			(at 600.71 240.03 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "88671e95-91eb-4adf-8718-801f696db05e")
 		)
@@ -35660,7 +35768,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 678.18 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -35784,7 +35892,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 753.11 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -35951,7 +36059,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 628.65 246.38 90)
 			(hide yes)
 			(show_name no)
@@ -36096,7 +36204,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 618.49 246.38 90)
 			(hide yes)
 			(show_name no)
@@ -36230,7 +36338,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "10uF 0402 Ceramic 20% 10V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 20% 16V X7R"
 			(at 77.47 213.36 90)
 			(hide yes)
 			(show_name no)
@@ -36241,7 +36349,7 @@
 				)
 			)
 		)
-		(property "MPN" "GMC04X5R106M10NT"
+		(property "MPN" "any/open"
 			(at 77.47 213.36 90)
 			(hide yes)
 			(show_name no)
@@ -36520,7 +36628,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "10uF 0402 Ceramic 20% 10V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 20% 16V X7R"
 			(at 77.47 224.79 90)
 			(hide yes)
 			(show_name no)
@@ -36531,7 +36639,7 @@
 				)
 			)
 		)
-		(property "MPN" "GMC04X5R106M10NT"
+		(property "MPN" "any/open"
 			(at 77.47 224.79 90)
 			(hide yes)
 			(show_name no)
@@ -36677,7 +36785,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 618.49 236.22 90)
 			(hide yes)
 			(show_name no)
@@ -36770,7 +36878,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-89-3"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
 			(at 553.72 263.525 0)
 			(hide yes)
 			(show_name no)
@@ -36806,7 +36914,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 558.8 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -36976,7 +37084,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 161.29 267.97 90)
 			(hide yes)
 			(show_name no)
@@ -37201,7 +37309,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 176.53 267.97 90)
 			(hide yes)
 			(show_name no)
@@ -37427,7 +37535,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 166.37 257.81 90)
 			(hide yes)
 			(show_name no)
@@ -37553,7 +37661,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 334.01 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -37823,7 +37931,7 @@
 				)
 			)
 		)
-		(property "Footprint" "200485-0740:CON_2004850740"
+		(property "Footprint" "CON_2004850740"
 			(at 793.75 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -37858,7 +37966,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 793.75 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -38146,7 +38254,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "10uF 0402 Ceramic 20% 10V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 20% 16V X7R"
 			(at 77.47 210.82 90)
 			(hide yes)
 			(show_name no)
@@ -38157,7 +38265,7 @@
 				)
 			)
 		)
-		(property "MPN" "GMC04X5R106M10NT"
+		(property "MPN" "any/open"
 			(at 77.47 210.82 90)
 			(hide yes)
 			(show_name no)
@@ -38528,7 +38636,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 220.98 255.27 90)
 			(hide yes)
 			(show_name no)
@@ -38665,7 +38773,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 306.07 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -39149,7 +39257,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "56k/1%"
+		(property "Value" "470R/1%"
 			(at 97.79 257.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39193,7 +39301,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 99.06 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -39204,7 +39312,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "56k 1% 63mW 0402"
+		(property "Specifications (For Resistors/Capacitors)" "470R 1% 63mW 0402"
 			(at 99.06 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -39215,7 +39323,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRGCQ0402F56K"
+		(property "MPN" "SFR01MZPF4700"
 			(at 99.06 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -39296,7 +39404,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "21.5k/1%"
+		(property "Value" "2.2k/1%"
 			(at 574.04 260.35 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39340,7 +39448,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 570.23 261.62 90)
 			(hide yes)
 			(show_name no)
@@ -39351,7 +39459,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "21.5k 1% 63mW 0402"
+		(property "Specifications (For Resistors/Capacitors)" "2.2k 1% 63mW 0402"
 			(at 570.23 261.62 90)
 			(hide yes)
 			(show_name no)
@@ -39362,7 +39470,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF2152TCE"
+		(property "MPN" "NQ02WGF2201TCE"
 			(at 570.23 261.62 90)
 			(hide yes)
 			(show_name no)
@@ -39698,6 +39806,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "any/open"
+			(at 143.51 264.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2d7ffb3c-162f-43b1-a61c-1b9bcdc8bace")
 		)
@@ -39735,7 +39854,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "56k/1%"
+		(property "Value" "470R/1%"
 			(at 542.29 236.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39779,7 +39898,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 543.56 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -39790,7 +39909,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "56k 1% 63mW 0402"
+		(property "Specifications (For Resistors/Capacitors)" "470R 1% 63mW 0402"
 			(at 543.56 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -39801,7 +39920,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRGCQ0402F56K"
+		(property "MPN" "SFR01MZPF4700"
 			(at 543.56 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -40040,7 +40159,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "56k/1%"
+		(property "Value" "470R/1%"
 			(at 533.4 236.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40084,7 +40203,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 534.67 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -40095,7 +40214,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "56k 1% 63mW 0402"
+		(property "Specifications (For Resistors/Capacitors)" "470R 1% 63mW 0402"
 			(at 534.67 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -40106,7 +40225,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRGCQ0402F56K"
+		(property "MPN" "SFR01MZPF4700"
 			(at 534.67 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -40187,7 +40306,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "56k/1%"
+		(property "Value" "470R/1%"
 			(at 554.99 236.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40231,7 +40350,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 556.26 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -40242,7 +40361,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "56k 1% 63mW 0402"
+		(property "Specifications (For Resistors/Capacitors)" "470R 1% 63mW 0402"
 			(at 556.26 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -40253,7 +40372,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRGCQ0402F56K"
+		(property "MPN" "SFR01MZPF4700"
 			(at 556.26 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -40467,7 +40586,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "10uF 0402 Ceramic 20% 10V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 20% 16V X7R"
 			(at 77.47 222.25 90)
 			(hide yes)
 			(show_name no)
@@ -40478,7 +40597,7 @@
 				)
 			)
 		)
-		(property "MPN" "GMC04X5R106M10NT"
+		(property "MPN" "any/open"
 			(at 77.47 222.25 90)
 			(hide yes)
 			(show_name no)
@@ -40927,7 +41046,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 217.17 270.51 90)
 			(hide yes)
 			(show_name no)
@@ -41008,7 +41127,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "56k/1%"
+		(property "Value" "470R/1%"
 			(at 101.6 257.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41052,7 +41171,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 102.87 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -41063,7 +41182,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "56k 1% 63mW 0402"
+		(property "Specifications (For Resistors/Capacitors)" "470R 1% 63mW 0402"
 			(at 102.87 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -41074,7 +41193,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRGCQ0402F56K"
+		(property "MPN" "SFR01MZPF4700"
 			(at 102.87 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -41314,7 +41433,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "21.5k/1%"
+		(property "Value" "2.2k/1%"
 			(at 129.54 281.94 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41358,7 +41477,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 125.73 283.21 90)
 			(hide yes)
 			(show_name no)
@@ -41369,7 +41488,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "21.5k 1% 63mW 0402"
+		(property "Specifications (For Resistors/Capacitors)" "2.2k 1% 63mW 0402"
 			(at 125.73 283.21 90)
 			(hide yes)
 			(show_name no)
@@ -41380,7 +41499,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF2152TCE"
+		(property "MPN" "NQ02WGF2201TCE"
 			(at 125.73 283.21 90)
 			(hide yes)
 			(show_name no)
@@ -41506,7 +41625,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 764.54 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -41662,7 +41781,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "10uF 0402 Ceramic 20% 10V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 20% 16V X7R"
 			(at 521.97 191.77 90)
 			(hide yes)
 			(show_name no)
@@ -41673,7 +41792,7 @@
 				)
 			)
 		)
-		(property "MPN" "GMC04X5R106M10NT"
+		(property "MPN" "any/open"
 			(at 521.97 191.77 90)
 			(hide yes)
 			(show_name no)
@@ -41887,7 +42006,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "10uF 0402 Ceramic 20% 10V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 20% 16V X7R"
 			(at 77.47 245.11 90)
 			(hide yes)
 			(show_name no)
@@ -41898,7 +42017,7 @@
 				)
 			)
 		)
-		(property "MPN" "GMC04X5R106M10NT"
+		(property "MPN" "any/open"
 			(at 77.47 245.11 90)
 			(hide yes)
 			(show_name no)
@@ -42059,7 +42178,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "56k/1%"
+		(property "Value" "470R/1%"
 			(at 535.94 236.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42103,7 +42222,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 537.21 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -42114,7 +42233,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "56k 1% 63mW 0402"
+		(property "Specifications (For Resistors/Capacitors)" "470R 1% 63mW 0402"
 			(at 537.21 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -42125,7 +42244,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRGCQ0402F56K"
+		(property "MPN" "SFR01MZPF4700"
 			(at 537.21 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -42251,7 +42370,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 775.97 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -42579,7 +42698,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 210.82 255.27 90)
 			(hide yes)
 			(show_name no)
@@ -42784,7 +42903,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 334.01 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -42940,7 +43059,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "10uF 0402 Ceramic 20% 10V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 20% 16V X7R"
 			(at 521.97 189.23 90)
 			(hide yes)
 			(show_name no)
@@ -42951,7 +43070,7 @@
 				)
 			)
 		)
-		(property "MPN" "GMC04X5R106M10NT"
+		(property "MPN" "any/open"
 			(at 521.97 189.23 90)
 			(hide yes)
 			(show_name no)
@@ -43717,7 +43836,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "56k/1%"
+		(property "Value" "470R/1%"
 			(at 91.44 257.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43761,7 +43880,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 92.71 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -43772,7 +43891,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "56k 1% 63mW 0402"
+		(property "Specifications (For Resistors/Capacitors)" "470R 1% 63mW 0402"
 			(at 92.71 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -43783,7 +43902,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRGCQ0402F56K"
+		(property "MPN" "SFR01MZPF4700"
 			(at 92.71 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -43951,6 +44070,17 @@
 			)
 		)
 		(property "Specifications (For Resistors/Capacitors)" "N/A"
+			(at 194.31 266.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "any/open"
 			(at 194.31 266.7 90)
 			(hide yes)
 			(show_name no)
@@ -44141,7 +44271,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 161.29 257.81 90)
 			(hide yes)
 			(show_name no)
@@ -44319,6 +44449,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "any/open"
+			(at 600.71 242.57 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "09ca32ff-128d-4d3e-a8a5-539a10fddf0a")
 		)
@@ -44409,7 +44550,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "10uF 0402 Ceramic 20% 10V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 20% 16V X7R"
 			(at 521.97 226.06 90)
 			(hide yes)
 			(show_name no)
@@ -44420,7 +44561,7 @@
 				)
 			)
 		)
-		(property "MPN" "GMC04X5R106M10NT"
+		(property "MPN" "any/open"
 			(at 521.97 226.06 90)
 			(hide yes)
 			(show_name no)
@@ -44566,7 +44707,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 628.65 236.22 90)
 			(hide yes)
 			(show_name no)
@@ -44768,7 +44909,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 354.33 271.78 90)
 			(hide yes)
 			(show_name no)
@@ -45457,7 +45598,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "56k/1%"
+		(property "Value" "470R/1%"
 			(at 107.95 257.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45501,7 +45642,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 109.22 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -45512,7 +45653,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "56k 1% 63mW 0402"
+		(property "Specifications (For Resistors/Capacitors)" "470R 1% 63mW 0402"
 			(at 109.22 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -45523,7 +45664,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRGCQ0402F56K"
+		(property "MPN" "SFR01MZPF4700"
 			(at 109.22 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -45648,7 +45789,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 327.66 121.92 90)
 			(hide yes)
 			(show_name no)
@@ -45909,7 +46050,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "56k/1%"
+		(property "Value" "470R/1%"
 			(at 104.14 257.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45953,7 +46094,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 105.41 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -45964,7 +46105,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "56k 1% 63mW 0402"
+		(property "Specifications (For Resistors/Capacitors)" "470R 1% 63mW 0402"
 			(at 105.41 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -45975,7 +46116,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRGCQ0402F56K"
+		(property "MPN" "SFR01MZPF4700"
 			(at 105.41 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -46120,7 +46261,7 @@
 				)
 			)
 		)
-		(property "MPN" "any/open"
+		(property "MPN" "C1005X5R1E104KT000E"
 			(at 212.09 270.51 90)
 			(hide yes)
 			(show_name no)
@@ -46288,6 +46429,17 @@
 			)
 		)
 		(property "Specifications (For Resistors/Capacitors)" "N/A"
+			(at 194.31 259.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "any/open"
 			(at 194.31 259.08 90)
 			(hide yes)
 			(show_name no)

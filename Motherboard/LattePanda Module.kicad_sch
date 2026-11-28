@@ -16981,7 +16981,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 445.77 109.22 90)
 			(hide yes)
 			(show_name no)
@@ -17211,7 +17211,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 167.64 198.12 90)
 			(hide yes)
 			(show_name no)
@@ -17593,7 +17593,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 449.58 152.4 90)
 			(hide yes)
 			(show_name no)
@@ -17753,7 +17753,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 453.39 116.84 90)
 			(hide yes)
 			(show_name no)
@@ -20001,7 +20001,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 146.05 191.77 90)
 			(hide yes)
 			(show_name no)
@@ -21011,7 +21011,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 454.66 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -21267,7 +21267,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 485.14 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -22323,7 +22323,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 450.5452 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -22366,7 +22366,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "15pF 0603 Ceramic 20% 16V X7R"
+		(property "Specifications (For Resistors/Capacitors)" "15pF 0402 Ceramic 5% 50V C0G/NP0"
 			(at 449.58 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -22377,7 +22377,7 @@
 				)
 			)
 		)
-		(property "MPN" "C0603C150K4RACTU"
+		(property "MPN" "any/open"
 			(at 449.58 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -22912,7 +22912,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 455.93 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -23463,7 +23463,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 447.04 336.55 0)
 			(hide yes)
 			(show_name no)
@@ -23723,7 +23723,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 336.55 44.45 90)
 			(hide yes)
 			(show_name no)
@@ -24190,7 +24190,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 76.2 212.09 90)
 			(hide yes)
 			(show_name no)
@@ -25205,7 +25205,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 266.7 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -25667,7 +25667,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 133.35 223.52 90)
 			(hide yes)
 			(show_name no)
@@ -25821,7 +25821,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 246.38 218.44 90)
 			(hide yes)
 			(show_name no)
@@ -26146,7 +26146,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 562.61 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -26464,7 +26464,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 455.93 157.48 90)
 			(hide yes)
 			(show_name no)
@@ -26923,6 +26923,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "any/open"
+			(at 191.77 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "acd5202f-be16-4bc7-94a1-abd35bef2841")
 		)
@@ -27310,6 +27321,17 @@
 				)
 			)
 		)
+		(property "Manufacturer" "any/open"
+			(at 49.53 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "13"
 			(uuid "a7b2839c-92be-435f-a1d8-b0065b80d095")
 		)
@@ -27600,7 +27622,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 113.03 153.67 90)
 			(hide yes)
 			(show_name no)
@@ -27760,7 +27782,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 246.38 208.28 90)
 			(hide yes)
 			(show_name no)
@@ -28140,7 +28162,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 92.71 223.52 90)
 			(hide yes)
 			(show_name no)
@@ -28260,7 +28282,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 448.6148 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -28303,7 +28325,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "15pF 0603 Ceramic 20% 16V X7R"
+		(property "Specifications (For Resistors/Capacitors)" "15pF 0402 Ceramic 5% 50V C0G/NP0"
 			(at 449.58 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -28314,7 +28336,7 @@
 				)
 			)
 		)
-		(property "MPN" "C0603C150K4RACTU"
+		(property "MPN" "any/open"
 			(at 449.58 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -28446,7 +28468,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 129.54 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -28677,7 +28699,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 359.41 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -29493,7 +29515,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 266.7 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -30040,7 +30062,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 359.41 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -30203,7 +30225,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 20.32 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -30761,6 +30783,17 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
+			(at 191.77 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "any/open"
 			(at 191.77 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -31568,7 +31601,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 297.18 345.44 0)
 			(hide yes)
 			(show_name no)
@@ -32277,7 +32310,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 455.93 127 90)
 			(hide yes)
 			(show_name no)
@@ -32744,7 +32777,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 439.42 127 0)
 			(hide yes)
 			(show_name no)
@@ -32907,7 +32940,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 20.32 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -33428,7 +33461,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 149.86 212.09 90)
 			(hide yes)
 			(show_name no)
@@ -33580,7 +33613,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 167.64 195.58 90)
 			(hide yes)
 			(show_name no)
@@ -34064,7 +34097,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 453.39 119.38 90)
 			(hide yes)
 			(show_name no)
@@ -34540,7 +34573,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 246.38 256.54 90)
 			(hide yes)
 			(show_name no)
@@ -34770,7 +34803,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 113.03 165.1 90)
 			(hide yes)
 			(show_name no)
@@ -35003,7 +35036,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 261.62 284.48 90)
 			(hide yes)
 			(show_name no)
@@ -35303,7 +35336,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 246.38 246.38 90)
 			(hide yes)
 			(show_name no)
@@ -35619,7 +35652,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 361.95 256.54 90)
 			(hide yes)
 			(show_name no)
@@ -35784,7 +35817,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "any/open"
 			(at 322.58 345.44 0)
 			(hide yes)
 			(show_name no)
