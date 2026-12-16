@@ -6039,7 +6039,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "A_HDJ_Library:D_0402_1005Metric"
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
 			(at 300.99 285.75 0)
 			(hide yes)
 			(show_name no)

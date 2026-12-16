@@ -26437,7 +26437,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 666.75 246.634 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26491,7 +26491,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 669.29 248.92 90)
 			(hide yes)
 			(show_name no)
@@ -26583,7 +26583,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 680.974 235.966 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26637,7 +26637,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 683.26 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -26729,7 +26729,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 670.814 235.966 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26783,7 +26783,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 673.1 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -26874,7 +26874,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 163.83 265.684 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26928,7 +26928,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 166.37 267.97 90)
 			(hide yes)
 			(show_name no)
@@ -27019,7 +27019,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 631.19 244.094 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27073,7 +27073,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 633.73 246.38 90)
 			(hide yes)
 			(show_name no)
@@ -27868,7 +27868,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 620.776 238.252 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27922,7 +27922,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 623.57 236.22 90)
 			(hide yes)
 			(show_name no)
@@ -28552,7 +28552,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 223.774 257.556 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28606,7 +28606,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 226.06 255.27 90)
 			(hide yes)
 			(show_name no)
@@ -29532,7 +29532,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 671.83 246.634 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29586,7 +29586,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 674.37 248.92 90)
 			(hide yes)
 			(show_name no)
@@ -29758,7 +29758,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 630.936 238.252 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29812,7 +29812,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 633.73 236.22 90)
 			(hide yes)
 			(show_name no)
@@ -31899,7 +31899,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 168.91 265.684 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31953,7 +31953,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 171.45 267.97 90)
 			(hide yes)
 			(show_name no)
@@ -32563,7 +32563,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 213.614 257.556 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32617,7 +32617,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 215.9 255.27 90)
 			(hide yes)
 			(show_name no)
@@ -33456,7 +33456,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 168.656 259.842 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33510,7 +33510,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 171.45 257.81 90)
 			(hide yes)
 			(show_name no)
@@ -33747,7 +33747,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 665.734 235.966 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33801,7 +33801,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 668.02 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -33893,7 +33893,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 173.736 259.842 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33947,7 +33947,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 176.53 257.81 90)
 			(hide yes)
 			(show_name no)
@@ -34038,7 +34038,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 621.03 244.094 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34092,7 +34092,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 623.57 246.38 90)
 			(hide yes)
 			(show_name no)
@@ -35253,7 +35253,7 @@
 				)
 			)
 		)
-		(property "Footprint" "A_HDJ_Library:D_SOD-323"
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 322.58 92.075 0)
 			(hide yes)
 			(show_name no)
@@ -35703,7 +35703,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 675.894 235.966 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35757,7 +35757,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 678.18 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -35859,7 +35859,7 @@
 				)
 			)
 		)
-		(property "Footprint" "A_HDJ_Library:D_SOD-323"
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 753.11 107.315 0)
 			(hide yes)
 			(show_name no)
@@ -35994,7 +35994,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 626.11 244.094 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36048,7 +36048,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 628.65 246.38 90)
 			(hide yes)
 			(show_name no)
@@ -36139,7 +36139,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 615.95 244.094 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36193,7 +36193,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 618.49 246.38 90)
 			(hide yes)
 			(show_name no)
@@ -36720,7 +36720,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 615.696 238.252 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36774,7 +36774,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 618.49 236.22 90)
 			(hide yes)
 			(show_name no)
@@ -37019,7 +37019,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 158.75 265.684 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37073,7 +37073,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 161.29 267.97 90)
 			(hide yes)
 			(show_name no)
@@ -37244,7 +37244,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 173.99 265.684 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37298,7 +37298,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 176.53 267.97 90)
 			(hide yes)
 			(show_name no)
@@ -37470,7 +37470,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 163.576 259.842 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37524,7 +37524,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 166.37 257.81 90)
 			(hide yes)
 			(show_name no)
@@ -38571,7 +38571,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 218.694 257.556 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38625,7 +38625,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 220.98 255.27 90)
 			(hide yes)
 			(show_name no)
@@ -40981,7 +40981,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 214.63 268.224 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41035,7 +41035,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 217.17 270.51 90)
 			(hide yes)
 			(show_name no)
@@ -42633,7 +42633,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 208.534 257.556 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42687,7 +42687,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 210.82 255.27 90)
 			(hide yes)
 			(show_name no)
@@ -44206,7 +44206,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 158.496 259.842 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44260,7 +44260,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 161.29 257.81 90)
 			(hide yes)
 			(show_name no)
@@ -44642,7 +44642,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 625.856 238.252 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44696,7 +44696,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 628.65 236.22 90)
 			(hide yes)
 			(show_name no)
@@ -46196,7 +46196,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 209.55 268.224 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46250,7 +46250,7 @@
 				)
 			)
 		)
-		(property "Specifications (For Resistors/Capacitors)" "0.1uF 0402 Ceramic 10% 25V X5R"
+		(property "Specifications (For Resistors/Capacitors)" "100nF 0402 Ceramic 10% 25V X5R"
 			(at 212.09 270.51 90)
 			(hide yes)
 			(show_name no)

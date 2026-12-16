@@ -14766,7 +14766,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "A_HDJ_Library:D_0402_1005Metric"
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
 			(at 156.21 274.32 0)
 			(hide yes)
 			(show_name no)
@@ -17730,7 +17730,7 @@
 				)
 			)
 		)
-		(property "Footprint" "A_HDJ_Library:D_SMA"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 179.07 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -18389,7 +18389,7 @@
 				)
 			)
 		)
-		(property "Footprint" "A_HDJ_Library:D_SMA"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 374.65 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -20633,7 +20633,7 @@
 				)
 			)
 		)
-		(property "Footprint" "A_HDJ_Library:D_SMA"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 374.65 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -22305,7 +22305,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "A_HDJ_Library:D_0402_1005Metric"
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
 			(at 172.72 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -22742,7 +22742,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "A_HDJ_Library:D_0402_1005Metric"
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
 			(at 165.1 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -23573,7 +23573,7 @@
 				)
 			)
 		)
-		(property "Footprint" "A_HDJ_Library:D_SMA"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 245.11 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -26535,7 +26535,7 @@
 				)
 			)
 		)
-		(property "Footprint" "A_HDJ_Library:D_SMA"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 248.92 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -30697,7 +30697,7 @@
 				)
 			)
 		)
-		(property "Footprint" "A_HDJ_Library:D_SMA"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 252.73 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -32368,7 +32368,7 @@
 				)
 			)
 		)
-		(property "Footprint" "A_HDJ_Library:D_SMA"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 171.45 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -33251,7 +33251,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "A_HDJ_Library:D_0402_1005Metric"
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
 			(at 148.59 274.32 0)
 			(hide yes)
 			(show_name no)
@@ -35082,7 +35082,7 @@
 				)
 			)
 		)
-		(property "Footprint" "A_HDJ_Library:D_SMA"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 175.26 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -35452,7 +35452,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "A_HDJ_Library:D_SOD-323"
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 414.02 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -36328,7 +36328,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "A_HDJ_Library:D_0402_1005Metric"
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
 			(at 427.99 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -37358,7 +37358,7 @@
 				)
 			)
 		)
-		(property "Footprint" "A_HDJ_Library:D_SMA"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 374.65 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -38991,7 +38991,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "A_HDJ_Library:D_0402_1005Metric"
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
 			(at 180.34 273.05 0)
 			(hide yes)
 			(show_name no)

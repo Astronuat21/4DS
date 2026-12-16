@@ -5162,7 +5162,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "A_HDJ_Library:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
 			(at 391.16 164.846 0)
 			(hide yes)
 			(show_name no)
@@ -6279,7 +6279,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "A_HDJ_Library:D_SOD-323"
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 361.315 152.4 0)
 			(hide yes)
 			(show_name no)

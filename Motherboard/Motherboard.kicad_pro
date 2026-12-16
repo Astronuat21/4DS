@@ -87,12 +87,36 @@
           "Removed Thermal Vias"
         ],
         [
+          "lib_footprint_mismatch|213500000|61677613|21bce9c1-fe8b-4f25-ad2c-f5faeab0e379|00000000-0000-0000-0000-000000000000",
+          "No error here"
+        ],
+        [
+          "lib_footprint_mismatch|216950000|110220000|211b271f-8a73-4afa-9d4e-a8f8e9eceffd|00000000-0000-0000-0000-000000000000",
+          "No error here"
+        ],
+        [
           "pth_inside_courtyard|193000000|135680000|e9fddba4-205a-475d-926f-86b292d6a313|b77d5f42-110a-43ef-89b5-39942b3c7a09",
           "Screw Hole"
         ],
         [
           "pth_inside_courtyard|256600001|135680001|5edcb232-76c9-47be-ae60-b4aa218602d2|b77d5f42-110a-43ef-89b5-39942b3c7a09",
           "Screw Hole"
+        ],
+        [
+          "silk_edge_clearance|279000000|101680000|a1b0e22e-4bc7-445b-bb5c-9bfad4322692|577b147e-177b-40c0-b435-a38be7413c68",
+          "No need for silkscreen here"
+        ],
+        [
+          "silk_edge_clearance|279000000|68170000|a1b0e22e-4bc7-445b-bb5c-9bfad4322692|7b16b164-e51b-4482-8001-dced1b7e5572",
+          "No need for silkscreen here"
+        ],
+        [
+          "silk_edge_clearance|279000000|82770000|a1b0e22e-4bc7-445b-bb5c-9bfad4322692|b813287c-7980-482f-8777-cdce82dfdd15",
+          "No need for silkscreen here"
+        ],
+        [
+          "silk_edge_clearance|279000000|87080000|a1b0e22e-4bc7-445b-bb5c-9bfad4322692|8246460a-f38c-4f33-8597-a391f5c6a2a2",
+          "No need for silkscreen here"
         ]
       ],
       "meta": {
@@ -180,10 +204,10 @@
         "min_through_hole_diameter": 0.2,
         "min_track_width": 0.1161,
         "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.2,
+        "min_via_diameter": 0.3,
         "solder_mask_clearance": 0.0,
         "solder_mask_min_width": 0.0,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -1675,7 +1699,7 @@
         "uuid": "2a6d114a-7fd7-4207-b5f7-4ea9c34f36aa"
       }
     ],
-    "used_designators": "R18-25,R53,R76-77,R83-84,R96-98,R109-156,R194-195,R200,R204,#FLG903-904,#FLG906,IC79-85,J81-82,J94,#PWR26,#PWR32-33,#PWR39,#PWR42,#PWR47,#PWR78,#PWR83,#PWR86-87,#PWR93-98,#PWR103,#PWR105,#PWR120-121,#PWR123,#PWR125-129,#PWR131-132,#PWR135-136,#PWR139,#PWR141,#PWR145,#PWR163,#PWR177-179,#PWR185,#PWR192-197,#PWR199,#PWR202-206,#PWR233-236,#PWR238-247,#PWR249-255,#PWR257-273,#PWR277-330,#PWR336-340,#PWR342-343,#PWR903-904,D4-6,D17,D24-25,D31-34,D78,L78-94,C87,C92,C94-102,C104-108,C128,C131,C133-135,C139,C143,C149,C152-153,C155-158,C164-222,E2,TP5-7,TP13,U78-81,U83-85,U100,TH78-79",
+    "used_designators": "R18-25,R53,R76-77,R83-84,R96-98,R109-156,R194-195,R200,R204,#FLG903-904,#FLG906,IC79-85,J81-82,J94,#PWR26,#PWR32-33,#PWR39,#PWR42,#PWR47,#PWR78,#PWR80,#PWR83,#PWR86-87,#PWR93-98,#PWR103,#PWR105,#PWR120-121,#PWR123,#PWR125-129,#PWR131-132,#PWR135-136,#PWR139,#PWR141,#PWR145,#PWR163,#PWR177-179,#PWR185,#PWR192-197,#PWR199,#PWR202-206,#PWR233-236,#PWR238-247,#PWR249-273,#PWR277-330,#PWR336-340,#PWR342-343,#PWR903-904,D4-6,D17,D24-25,D31-34,D78,L78-94,C87,C92,C94-102,C104-108,C128,C131,C133-135,C139,C143,C149,C152-153,C155-158,C164-222,E2,TP5-7,TP13,TP78-83,U78-81,U83-85,U100,TH78-79",
     "variants": []
   },
   "sheets": [
